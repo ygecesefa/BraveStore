@@ -1,0 +1,52 @@
+name: Catalog Sync & Bulk Repo Ingest
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  push:
+    branches: [ main ]
+    paths:
+      - 'catalog/repos.json'
+      - 'catalog/bulk-add.txt'
+      - 'scripts/sync_catalog.py'
+      - '.github/workflows/catalog-sync.yml'
+  workflow_dispatch:
+    inputs:
+      add_repos:
+        description: 'Comma/newline separated owner/repo list (optional "| Category")'
+        required: false
+        default: ''
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Sync catalog and process bulk repo queue
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          EXTRA_REPOS: ${{ github.event.inputs.add_repos || '' }}
+        run: python3 scripts/sync_catalog.py --consume-bulk
+
+      - name: Commit updated catalog files
+        run: |
+          if git diff --quiet -- catalog/repos.json catalog/index.json catalog/bulk-add.txt; then
+            echo "No catalog changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add catalog/repos.json catalog/index.json catalog/bulk-add.txt
+          git commit -m "chore(catalog): sync Switch 2 repos & release index [skip ci]"
+          git push

@@ -1,0 +1,19 @@
+# BraveStore Toplu Repo Ekleme Kuyruğu / Bulk Repo Add Queue
+#
+# Bu dosyaya GitHub web arayüzünden doğrudan repo ekleyip commit edebilirsiniz.
+# Her push sonrasında GitHub Actions (.github/workflows/catalog-sync.yml):
+#   1. Aşağıdaki repoları GitHub API ile otomatik analiz eder,
+#   2. catalog/repos.json dosyasına ekler (tekrarları atlar),
+#   3. catalog/index.json sürüm özetlerini günceller,
+#   4. İşlenen satırları bu dosyadan temizler.
+#
+# Biçim / Format:
+#   owner/repo
+#   owner/repo | Kategori
+#
+# Kategoriler / Categories:
+#   Launcher, Emulator, CFW-kaiHEN, Tool, Media
+#
+# Örnek / Example:
+#   ouncebrew/hbmenu | Tool
+#   someuser/new-emu | Emulator
