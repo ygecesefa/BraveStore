@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T14:09:28Z",
+  "generated_at": "2026-12-31T23:19:44Z",
   "repo_count": 64,
   "indexed_count": 64,
   "releases": {
@@ -341,16 +341,16 @@
       "changelog": "Copy `kaihen-updater.nro` to `/switch/` on the SD card.\n\n- Works with kaiHEN 1.0.0. The updater before this one cannot find or install that release.\n- Can also install hbmenu and the apps in the release's `switch` folder (hpak and OunceShell), with kaiHEN or alone. This is off unless you choose it, and replaces the ones you have.\n- \"Check for update\" can download and install the latest release again when kaiHEN is up to date.\n- Supports plugin folders and `flags/manual.flag`, and moves the plugins back when you install a kaiHEN from before them.\n- The zip list marks only versions such as 1.0.0 as the latest, not ones with a date.\n\nNeeds a kaiHEN with [hot reload](https://github.com/ouncebrew/kaihen/pull/65). Coming from one without it, restart the console once after the update.\n"
     },
     "sw2transfer": {
-      "tag": "v2.2.2",
-      "release_name": "SW2Transfer 2.2.2",
+      "tag": "v2.3.0",
+      "release_name": "SW2Transfer 2.3.0",
       "prerelease": false,
-      "published_at": "2026-12-16",
+      "published_at": "2026-12-31",
       "asset_name": "sw2transfer.nro",
-      "asset_size": 22361205,
-      "download_url": "https://github.com/Rodpad/SW2Transfer/releases/download/v2.2.2/sw2transfer.nro",
-      "asset_sha256": "970a3f876fc17b45c1164e82679a635225f2fc49ded02c2fa967c531de51d1c8",
-      "checksum_url": "https://github.com/Rodpad/SW2Transfer/releases/download/v2.2.2/SHA256SUMS",
-      "changelog": "## What's new in 2.2.2\n\n- **Search for files by name.** The **Search** box at the top of the web page finds files and folders in the folder you are in and every folder inside it. Plain text matches anywhere in a name (`mario` finds `Mario Kart.nsp` and `super_mario.sav`), `*` and `?` work as wildcards, and text in quotes (`\"boot.dat\"`) matches that exact name only. Capitals don't matter.\n- **Work with the results.** Each result shows the folder it is in, and **Open folder** takes you there. Results can be ticked and downloaded, copied, moved or deleted like any other items; a download of results from different folders comes as one zip that keeps their folders.\n- **See a long search working.** While it runs, a turning ring and a sliding bar show it is still going, with how many folders it has looked in, how many items it has found so far and the seconds taken. **Stop search** ends it.\n- **Limits:** a search stops after a minute, or after 2,000 results (500 when the background plugin is serving).\n\n## Install\n\nFrom 2.2.0 the app offers this update by itself when it starts; choose **Update**. Otherwise copy `sw2transfer.nro` to `sdmc:/switch/sw2transfer/` (replacing the old one) and launch it. The new app updates a 2.1.0 or later background plugin by itself, so search also works with the app closed.\n\n`sw2xfer.py` is also attached, and at https://github.com/rodpad/SW2Transfer.\n"
+      "asset_size": 22471669,
+      "download_url": "https://github.com/Rodpad/SW2Transfer/releases/download/v2.3.0/sw2transfer.nro",
+      "asset_sha256": "e69dc3fa2634372916b610e2403be40c79a5db5f13efdfc03db0eed08aa60210",
+      "checksum_url": "https://github.com/Rodpad/SW2Transfer/releases/download/v2.3.0/SHA256SUMS",
+      "changelog": "## What's new in 2.3.0\n\n- **SW2Transfer updated for kaiHEN 1.0.0.** It still works on kaiHEN 20261201.1. On kaiHEN 1.0.0, the background plugin starts as soon as you install it, so you don't need to restart kaiHEN. If the plugin isn't running, you can start it with the new **Start plugin** button on the Updates screen.\n- **The background plugin uses much less memory.** It now uses about 15 MB in total, down from 83 MB.\n- **The background plugin now sleeps when your console sleeps**, and carries on when the console wakes up.\n- **The Switch screen now says Receiving and Sending instead of Upload and Download.** Receiving means a file is coming to your Switch, and Sending means a file is going to your computer.\n- **Each transfer now uses up to 8 connections.** Using more wasn't faster in tests. If you set the number yourself with the `-n` option in `sw2xfer.py`, you can choose from 1 to 8.\n- **You can install the background plugin again straight after uninstalling it, without restarting kaiHEN.** This needs a version of kaiHEN that can start plugins while it's running, such as kaiHEN 1.0.0. On older versions, you'll need to restart kaiHEN after installing the plugin again.\n- **Checksums now work straight after an upload.** Before, the checksum could fail and say that the file had changed.\n\n## Known issue\n\nFiles and folders with accents, Japanese characters or emoji in their names transfer correctly, but the Switch 2 leaves them out of folder lists.\n\n## How to install\n\nIf you have version 2.2.0 or later, open SW2Transfer and choose **Update** when it offers you the new version.\n\nIf you have an older version, or you're installing SW2Transfer for the first time, copy `sw2transfer.nro` to the `/switch/sw2transfer/` folder on your SD card. Replace the old file if there is one, then open SW2Transfer.\n\nSW2Transfer can also update your background plugin from older versions. If your plugin is version 2.1.0 or later, it updates by itself when you open SW2Transfer. If it's older, choose **Update plugin** on the Updates screen,"
     },
     "ouncemtp": {
       "tag": "v1.1.0",
