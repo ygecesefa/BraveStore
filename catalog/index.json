@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T20:29:36Z",
+  "generated_at": "2026-12-31T05:45:08Z",
   "repo_count": 64,
   "indexed_count": 64,
   "releases": {
@@ -305,16 +305,16 @@
       "changelog": "> [!CAUTION]\n> **NO WARRANTY. THE AUTHORS TAKE NO RESPONSIBILITY FOR ANY DAMAGE OR LOSS** (console, SD card, USB drive, computer, saved data, account). Use it at your own risk and back up your saves first.\n\n> [!IMPORTANT]\n> **Use dumps of games you own, made by you.** No game, key or console file is included.\n\n**This is a pre-release.** 0.8.2 is still the latest stable version.\n\n## New since 0.9.1\n\n**Game loader**\n- Games whose program is stored sparse in the NSP or XCI start (@JJTapiaXX, #160).\n- Games with up to 128 add-on content packages start; the limit was 64 (@leleletus, #169).\n- Videos of Switch games no longer freeze or go black after a second (@leleletus, #170).\n- Mods for add-on content: put them in `aoc/<4 digits>/` of a mod set. Add-ons unpacked as `aoc/<4 digits>.romfs` are read too. A folder named `aoc` at the top of a mod set is no longer laid over the game's files (@squallsama, #163).\n- The overlay no longer hangs games that make their window again or keep a restricted queue (@hellmew, #158).\n- A Switch game that sets a performance configuration the console refuses goes on instead of closing (#161).\n- Modules a game loads while it runs get the loader's functions too, so their cache storage and other calls are answered (#135, #155).\n- Switch games get their own name as their one argument, instead of none (#165).\n- The image made of a game's modules has a module header of its own, for games that walk over all modules (#166).\n- Buttons are no longer lost to a game that draws without NVN (#144).\n- Add-on content numbered `0100...` is accepted for a game numbered `0400...`, with LayeredFS too (#148).\n\n**Menu**\n- When the previous LayeredFS session can't be put back, the notice names the possible fix and **X** offers it: delete what was left in the title's place and clear the record. It lists what goes, and **Y** confirms, not A (#171).\n- Fragmented files on exFAT USB drives are read directly, without the long stalls (@hellmew, #167).\n\n**Coming from 0.8.2?** See [0.9.1](https://github.com/Olmectron/nx2"
     },
     "okaihen": {
-      "tag": "build-c94e24d8156c82e739e6533a68eafc67e9519327",
-      "release_name": "okaihen c94e24d",
+      "tag": "build-4ff67b429fdc04f93216bf7f6d8a32a54ba7b6dc",
+      "release_name": "okaihen 4ff67b4",
       "prerelease": false,
-      "published_at": "2026-12-26",
+      "published_at": "2026-12-30",
       "asset_name": "okaihen.zip",
-      "asset_size": 386642,
-      "download_url": "https://github.com/Doofenshmirtz-Homebrew-Incorporated/okaihen/releases/download/build-c94e24d8156c82e739e6533a68eafc67e9519327/okaihen.zip",
-      "asset_sha256": "c0a8ad292770216bdfe197ea8acce78c7b921c3926af77e3ebd914f5a124a50f",
-      "checksum_url": "https://github.com/Doofenshmirtz-Homebrew-Incorporated/okaihen/releases/download/build-c94e24d8156c82e739e6533a68eafc67e9519327/SHA256SUMS.txt",
-      "changelog": "Build from commit c94e24d8156c82e739e6533a68eafc67e9519327."
+      "asset_size": 391382,
+      "download_url": "https://github.com/Doofenshmirtz-Homebrew-Incorporated/okaihen/releases/download/build-4ff67b429fdc04f93216bf7f6d8a32a54ba7b6dc/okaihen.zip",
+      "asset_sha256": "7923580ba8ea1ed572ff953632d8e6e66db19ab7da89fdbaa9236552d3c0e8a5",
+      "checksum_url": "https://github.com/Doofenshmirtz-Homebrew-Incorporated/okaihen/releases/download/build-4ff67b429fdc04f93216bf7f6d8a32a54ba7b6dc/SHA256SUMS.txt",
+      "changelog": "Build from commit 4ff67b429fdc04f93216bf7f6d8a32a54ba7b6dc."
     },
     "bravestore": {
       "tag": "v0.3.0",
@@ -473,16 +473,16 @@
       "changelog": "## kaiHEN compatibility\n\n- **Minimum:** kaiHEN 20261127.1.\n- **Recommended:** official [kaiHEN latest](https://github.com/ouncebrew/kaihen/releases/latest).\n- kaiHEN is **not bundled**: copy its `sdcard/` contents to the SD card root. Note: in official kaiHEN `1.0.0` zip, `bootstrap.bin` is only at the zip root — move it to `/kaihen/bin/bootstrap.bin` on the SD card.\n\n## What's changed\n\n- **Better failure diagnostics in normal mode:** bootstrap timeout now prints partial `BOOT-TRACE` and the stuck op/result; failure reports include a short stage summary and SD plugin/cache list.\n- **Safer and clearer failure recovery:** default bootstrap timeout reduced to 20s; when bootstrap is still running or retirement is not clean, handles and cache state are left untouched rather than torn down. Messages now state clearly when it is likely a kaihen/SD issue, whether console/save are safe, and how to restart safely. Temporary domain objects closed after policy read.\n\nInstall and flashing instructions are in [`README.md`](https://github.com/SeanHeuc/Civ-Autoloader/blob/1.7.8/README.md).\n"
     },
     "hpak": {
-      "tag": "1.0.2",
-      "release_name": "hpak 1.0.2",
+      "tag": "1.0.3",
+      "release_name": "hpak 1.0.3",
       "prerelease": false,
-      "published_at": "2026-12-30",
+      "published_at": "2026-12-31",
       "asset_name": "hpak.nro",
       "asset_size": 1038217,
-      "download_url": "https://github.com/ouncebrew/hpak/releases/download/1.0.2/hpak.nro",
-      "asset_sha256": "2f66ede2c0699243bc075a96b19445bae2b0374d323ddb7397f6ce56f5f7552f",
+      "download_url": "https://github.com/ouncebrew/hpak/releases/download/1.0.3/hpak.nro",
+      "asset_sha256": "bde88194585a79b5a98ff0b77087045d66fc68b8fa8a31cd600eabcf5109c0aa",
       "checksum_url": "",
-      "changelog": "**Full Changelog**: https://github.com/ouncebrew/hpak/compare/1.0.1...1.0.2"
+      "changelog": ""
     },
     "90dns-tester": {
       "tag": "1.0.5-Ounce",
