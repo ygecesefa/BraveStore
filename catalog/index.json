@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T06:04:06Z",
+  "generated_at": "2027-01-01T19:38:51Z",
   "repo_count": 64,
   "indexed_count": 64,
   "releases": {
@@ -341,16 +341,16 @@
       "changelog": "Copy `kaihen-updater.nro` to `/switch/` on the SD card.\n\n- Works with kaiHEN 1.0.0. The updater before this one cannot find or install that release.\n- Can also install hbmenu and the apps in the release's `switch` folder (hpak and OunceShell), with kaiHEN or alone. This is off unless you choose it, and replaces the ones you have.\n- \"Check for update\" can download and install the latest release again when kaiHEN is up to date.\n- Supports plugin folders and `flags/manual.flag`, and moves the plugins back when you install a kaiHEN from before them.\n- The zip list marks only versions such as 1.0.0 as the latest, not ones with a date.\n\nNeeds a kaiHEN with [hot reload](https://github.com/ouncebrew/kaihen/pull/65). Coming from one without it, restart the console once after the update.\n"
     },
     "sw2transfer": {
-      "tag": "v2.3.0",
-      "release_name": "SW2Transfer 2.3.0",
+      "tag": "v2.4.1",
+      "release_name": "SW2Transfer 2.4.1",
       "prerelease": false,
-      "published_at": "2026-12-31",
+      "published_at": "2027-01-01",
       "asset_name": "sw2transfer.nro",
-      "asset_size": 22471669,
-      "download_url": "https://github.com/Rodpad/SW2Transfer/releases/download/v2.3.0/sw2transfer.nro",
-      "asset_sha256": "e69dc3fa2634372916b610e2403be40c79a5db5f13efdfc03db0eed08aa60210",
-      "checksum_url": "https://github.com/Rodpad/SW2Transfer/releases/download/v2.3.0/SHA256SUMS",
-      "changelog": "## What's new in 2.3.0\n\n- **SW2Transfer updated for kaiHEN 1.0.0.** It still works on kaiHEN 20261201.1. On kaiHEN 1.0.0, the background plugin starts as soon as you install it, so you don't need to restart kaiHEN. If the plugin isn't running, you can start it with the new **Start plugin** button on the Updates screen.\n- **The background plugin uses much less memory.** It now uses about 15 MB in total, down from 83 MB.\n- **The background plugin now sleeps when your console sleeps**, and carries on when the console wakes up.\n- **The Switch screen now says Receiving and Sending instead of Upload and Download.** Receiving means a file is coming to your Switch, and Sending means a file is going to your computer.\n- **Each transfer now uses up to 8 connections.** Using more wasn't faster in tests. If you set the number yourself with the `-n` option in `sw2xfer.py`, you can choose from 1 to 8.\n- **You can install the background plugin again straight after uninstalling it, without restarting kaiHEN.** This needs a version of kaiHEN that can start plugins while it's running, such as kaiHEN 1.0.0. On older versions, you'll need to restart kaiHEN after installing the plugin again.\n- **Checksums now work straight after an upload.** Before, the checksum could fail and say that the file had changed.\n\n## Known issue\n\nFiles and folders with accents, Japanese characters or emoji in their names transfer correctly, but the Switch 2 leaves them out of folder lists.\n\n## How to install\n\nIf you have version 2.2.0 or later, open SW2Transfer and choose **Update** when it offers you the new version.\n\nIf you have an older version, or you're installing SW2Transfer for the first time, copy `sw2transfer.nro` to the `/switch/sw2transfer/` folder on your SD card. Replace the old file if there is one, then open SW2Transfer.\n\nSW2Transfer can also update your background plugin from older versions. If your plugin is version 2.1.0 or later, it updates by itself when you open SW2Transfer. If it's older, choose **Update plugin** on the Updates screen,"
+      "asset_size": 23797973,
+      "download_url": "https://github.com/Rodpad/SW2Transfer/releases/download/v2.4.1/sw2transfer.nro",
+      "asset_sha256": "801d568ebcdb2f86a26b1afecb1658157b26fd0f8304b89ac7c7dc7e3c6d6a66",
+      "checksum_url": "https://github.com/Rodpad/SW2Transfer/releases/download/v2.4.1/SHA256SUMS",
+      "changelog": "## What's new in 2.4.1\n\nThis covers everything that's new since version 2.3.0.\n\n- **Transfers now show a notification popup on your Switch.** When SW2Transfer is closed, the background plugin shows a popup over your game or the HOME Menu. It shows the total speed, how much has been transferred, how many files are left and how long is left. When the transfer ends, it tells you whether it finished, failed or was cancelled. The popup disappears for a moment when you take a screenshot or press HOME.\n- **SW2Transfer now uses zstd compression to speed up transfers.** Files that compress well, such as text, code and uncompressed archives, can upload about 40% faster. In a wired test, a 5 GB .tar file uploaded at 125 MB/s instead of 88 MB/s. Most games are already compressed, so their speed stays the same.\n\n  It's on by default for web page uploads and in `sw2xfer.py`, which needs Python 3.14 or the `zstandard` package for it. Add `--no-zstd` to turn it off.\n- **You can see how long transfers will take.** The web page, the SW2Transfer app and `sw2xfer.py` now show the time left for each file and for the whole queue.\n- **SW2Transfer asks what to do with file names your Switch can't read.** These are names with curly quotes, long dashes, accents or other special characters, which the Switch 2 leaves out of folder lists. The web page and `sw2xfer.py` can now rename them for you, let you type a new name, or skip the file. FTP can't ask, so it refuses these names and tells you why.\n- **Checksums and copies no longer fail after the background plugin has been running for a while.** In version 2.3.0, they could stop working with a message that there wasn't enough memory.\n- **Searching for files no longer fails when there are a lot of results.** In version 2.3.0, a search on the web page could run out of memory after the background plugin had been running for a while.\n- **The web page no longer stops opening after you upload a lot of small files.** This could happen when the background plugin ran low on memory.\n- **Stopping `sw2x"
     },
     "ouncemtp": {
       "tag": "v1.1.0",
