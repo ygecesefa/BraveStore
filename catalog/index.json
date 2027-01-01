@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T23:19:44Z",
+  "generated_at": "2027-01-01T06:04:06Z",
   "repo_count": 64,
   "indexed_count": 64,
   "releases": {
@@ -305,16 +305,16 @@
       "changelog": "> [!CAUTION]\n> **NO WARRANTY. THE AUTHORS TAKE NO RESPONSIBILITY FOR ANY DAMAGE OR LOSS** (console, SD card, USB drive, computer, saved data, account). Use it at your own risk and back up your saves first.\n\n> [!IMPORTANT]\n> **Use dumps of games you own, made by you.** No game, key or console file is included.\n\n**This is a pre-release.** 0.8.2 is still the latest stable version.\n\n## New since 0.9.1\n\n**Game loader**\n- Games whose program is stored sparse in the NSP or XCI start (@JJTapiaXX, #160).\n- Games with up to 128 add-on content packages start; the limit was 64 (@leleletus, #169).\n- Videos of Switch games no longer freeze or go black after a second (@leleletus, #170).\n- Mods for add-on content: put them in `aoc/<4 digits>/` of a mod set. Add-ons unpacked as `aoc/<4 digits>.romfs` are read too. A folder named `aoc` at the top of a mod set is no longer laid over the game's files (@squallsama, #163).\n- The overlay no longer hangs games that make their window again or keep a restricted queue (@hellmew, #158).\n- A Switch game that sets a performance configuration the console refuses goes on instead of closing (#161).\n- Modules a game loads while it runs get the loader's functions too, so their cache storage and other calls are answered (#135, #155).\n- Switch games get their own name as their one argument, instead of none (#165).\n- The image made of a game's modules has a module header of its own, for games that walk over all modules (#166).\n- Buttons are no longer lost to a game that draws without NVN (#144).\n- Add-on content numbered `0100...` is accepted for a game numbered `0400...`, with LayeredFS too (#148).\n\n**Menu**\n- When the previous LayeredFS session can't be put back, the notice names the possible fix and **X** offers it: delete what was left in the title's place and clear the record. It lists what goes, and **Y** confirms, not A (#171).\n- Fragmented files on exFAT USB drives are read directly, without the long stalls (@hellmew, #167).\n\n**Coming from 0.8.2?** See [0.9.1](https://github.com/Olmectron/nx2"
     },
     "okaihen": {
-      "tag": "build-4ff67b429fdc04f93216bf7f6d8a32a54ba7b6dc",
-      "release_name": "okaihen 4ff67b4",
+      "tag": "build-5d78cebf182ec1be43acb9c470b5f2377282173e",
+      "release_name": "okaihen 5d78ceb",
       "prerelease": false,
-      "published_at": "2026-12-30",
+      "published_at": "2027-01-01",
       "asset_name": "okaihen.zip",
-      "asset_size": 391382,
-      "download_url": "https://github.com/Doofenshmirtz-Homebrew-Incorporated/okaihen/releases/download/build-4ff67b429fdc04f93216bf7f6d8a32a54ba7b6dc/okaihen.zip",
-      "asset_sha256": "7923580ba8ea1ed572ff953632d8e6e66db19ab7da89fdbaa9236552d3c0e8a5",
-      "checksum_url": "https://github.com/Doofenshmirtz-Homebrew-Incorporated/okaihen/releases/download/build-4ff67b429fdc04f93216bf7f6d8a32a54ba7b6dc/SHA256SUMS.txt",
-      "changelog": "Build from commit 4ff67b429fdc04f93216bf7f6d8a32a54ba7b6dc."
+      "asset_size": 390731,
+      "download_url": "https://github.com/Doofenshmirtz-Homebrew-Incorporated/okaihen/releases/download/build-5d78cebf182ec1be43acb9c470b5f2377282173e/okaihen.zip",
+      "asset_sha256": "9f83f217830159c061ce7debec470e81c9517c141b5c31e6abe22607e6f8f28c",
+      "checksum_url": "https://github.com/Doofenshmirtz-Homebrew-Incorporated/okaihen/releases/download/build-5d78cebf182ec1be43acb9c470b5f2377282173e/SHA256SUMS.txt",
+      "changelog": "Build from commit 5d78cebf182ec1be43acb9c470b5f2377282173e."
     },
     "bravestore": {
       "tag": "v0.3.0",
@@ -365,16 +365,16 @@
       "changelog": "## 1.1.0\n\n- **Fixed: uploads that hang, then every later file fails** (#1, #5).\n  About 1 file in 512 left the PC and the console waiting on each other until\n  the timeout. On Linux this showed up as \"could not send object\".\n- **Fixed: files over 4 GiB** failing at once from Windows (#4, thanks\n  @AlvaroEPena for #3) or getting cut short from Linux/macOS.\n- **Fixed: big uploads timing out** before they started.\n- **Fixed: uploads from Linux/macOS at USB 3** stopping after 500 bytes.\n- **Bigger transfer buffers**, for better speed. Over USB 2 the limit is still\n  about 40 MB/s. The log now shows each file's speed and whether USB 3 is\n  enabled.\n- A file that hits FAT32's 4 GiB limit now shows an error on the console."
     },
     "sphaira": {
-      "tag": "1.1.7",
-      "release_name": "1.1.7",
+      "tag": "1.1.8",
+      "release_name": "1.1.8",
       "prerelease": false,
-      "published_at": "2026-12-29",
+      "published_at": "2027-01-01",
       "asset_name": "sphaira.zip",
-      "asset_size": 9488557,
-      "download_url": "https://github.com/NaGaa95/sphaira/releases/download/1.1.7/sphaira.zip",
-      "asset_sha256": "3e734d4fee9e2af944005b5334a04bf3594c8e080993a155ef7d2f6820a5232f",
+      "asset_size": 9671655,
+      "download_url": "https://github.com/NaGaa95/sphaira/releases/download/1.1.8/sphaira.zip",
+      "asset_sha256": "0f3c897f39b4f50e9ebe13851bc7712e8d67a62f74b986aed2019dd38cfdd1ee",
       "checksum_url": "",
-      "changelog": "# Sphaira 1.1.7\n\n### Switch & Switch 2 :\n- Added deleting saves from the Saves menu. ([#519](https://github.com/NaGaa95/sphaira/pull/519), @thefriendlyhedgehog)\n- Added NAND backup over MTP & MTP, with the option \"Show bis storage\". The partitions can only be read.\n- Improved the Spanish translation. ([#516](https://github.com/NaGaa95/sphaira/pull/516), @Eternalred05)\n\n### Switch :\n- Fixed crashes and freezes when a USB drive was unplugged while it was in use.\n- Fixed partitions missing on USB drives with several of them, and NTFS folders cut short by a damaged file.\n- Fixed jumping in `.ts` and `.mpg` videos.\n\n### Switch 2 :\n- Added USB drives, with FAT32, exFAT and NTFS.\n- Added the video player and Media. \n  - H.264, VP8, VP9 and AV1 use hardware decoding.\n  - It needs kaiHEN 20261201 or newer.\n- Added \"Reload kaiHEN\" in the Advanced options, to update it without restarting the console. ([#517](https://github.com/NaGaa95/sphaira/pull/517), @thefriendlyhedgehog)\n  - It needs a kaiHEN newer than 20261201.1. \n- Fixed tickets being shown as missing when the console doesn't let them be listed. ([#518](https://github.com/NaGaa95/sphaira/pull/518), @strongt1me)\n"
+      "changelog": "# Sphaira 1.1.8\n\n### Switch & Switch 2 :\n- \"Check for Updates\" is now hidden when \"Update available\" is already shown.\n\n### Switch 2 :\n- Added a kaiHEN menu, above Menus in the left options.\n  - **Plugins**: enable, disable, start, stop or restart them.\n  - **Settings**: game mods, plugins in games, crash reports, homebrew menu button and kaiHEN log.\n  - **Update kaiHEN**: downloads the latest version and reloads it.\n  - \"Reload kaiHEN\" has moved there from the Advanced options.\n  - Plugins and settings need kaiHEN 1.0.0 or newer.\n- Added \"Browse files\" for games, to open their RomFS or ExeFS without any keys.\n  - Some games, and the files of their update, need Sphaira to be opened by holding R on the game.\n- Added opening and exporting Switch 1 games to NSZ, with the `prod.keys` of a Switch 1 in `/switch/prod.keys`.\n- Added \"Reset launch version\", to start an older version of a game when the console asks for an update.\n- Fixed the buttons and corners of the \"Reload kaiHEN\" window being cut off.\n- Fixed the CPU boost text showing the clock speeds of the Switch 1.\n"
     },
     "jksv-ns2": {
       "tag": "v1.0.2",
